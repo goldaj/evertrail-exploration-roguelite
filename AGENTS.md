@@ -17,3 +17,8 @@ Lire `docs/MANUAL_TACTICAL_COMBAT.md` avant toute reprise. Branche `feat/tactica
 - `game/app.py` : touches Espace puis 1/2/3 ; instructions de l'overlay actualisées.
 - `tests/test_manual_combat.py` : neuf scénarios en Python pur, dont 20 graines d'ennemis de début de jeu. Workflow `manual-combat.yml` pour Python 3.10/3.12.
 - Contrôler réellement la CI, puis tester une run complète Pygame au clavier et revoir l'équilibrage HP/soins, 3–10 paliers, boss et recharge avant fusion. Ne pas déclarer le jeu « équilibré » sur un seul niveau.
+
+
+## Socle commun des agents
+
+Lorsque le référentiel privé du propriétaire est accessible via un accès autorisé ou une installation locale, charger ses instructions et les skills pertinents à une révision approuvée. Les règles locales, autorisations, branches et validations restent prioritaires. Signaler les accès manquants et ne pas publier de contenu privé. Cette intégration ne constitue pas une autorisation de déploiement, d'opération financière ou d'expérimentation.
