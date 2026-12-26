@@ -36,3 +36,10 @@ Aucun AGENTS.md initial. Il manque encore les questions et réponses intégrales
 - Bug constaté : le mode auto OFF stoppait les tours sans proposer de décisions manuelles. Correction : actions 1 attaque, 2 garde, 3 puissance avec recharge 3 tours, Espace auto/manuel ; règles de dégâts cohérentes et logs dédupliqués.
 - Tests hors écran couvrant la simulation de tours et l'équilibrage de 20 graines en tout début de jeu ; intégration Pygame et campagne complète non validées. Workflow ajouté, statut CI à vérifier.
 - Voir `docs/MANUAL_TACTICAL_COMBAT.md` ; étape suivante : métriques de TTK et taux de victoire en multi-seed avant réglages des ennemis. Aucune donnée privée ni assets modifiés.
+
+## 2026-12-26 — Contrôler les quatre modules de combat de la CI
+
+Date de séance, heures individuelles non disponibles. Résumés limités à ce dépôt, hors échanges privés, identifiants et sorties brutes.
+
+- **Utilisateur** (résumé) — Vérifier l’existant, avancer dépôt par dépôt, tester la parité et documenter la reprise. Étendre ensuite la passe et fusionner les intégrations contrôlées.
+- **Assistant** (résumé) — Les quatre sources du combat passent. Un contre-exemple de portée Python justifie de conserver la compilation native. [Protocole, limites et retour arrière](../PROJECT_TOOLKIT.md).
